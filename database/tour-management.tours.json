@@ -1,0 +1,191 @@
+[{
+  "_id": {
+    "$oid": "68138a3eaae22fe9878b537e"
+  },
+  "title": "Westminister Bridge",
+  "city": "London",
+  "address": "Somewhere in London",
+  "distance": 300,
+  "price": 99,
+  "maxGroupSize": 10,
+  "desc": "this is the description",
+  "reviews": [
+    {
+      "$oid": "68144f0d42dbb95b29f07e4e"
+    },
+    {
+      "$oid": "6814517342dbb95b29f07e52"
+    },
+    {
+      "$oid": "68161b53faef6843cf8d66a5"
+    }
+  ],
+  "photo": "tour-img01.jpg",
+  "featured": true,
+  "updatedAt": {
+    "$date": "2025-05-03T13:34:11.648Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68138a3eaae22fe9878b537f"
+  },
+  "title": "Bali, Indonesia",
+  "city": "Bali",
+  "address": "Somewhere in Indonesia",
+  "distance": 400,
+  "price": 99,
+  "maxGroupSize": 8,
+  "desc": "this is the description",
+  "reviews": [
+    {
+      "$oid": "6815da79854f4ff477ce1719"
+    }
+  ],
+  "photo": "tour-img02.jpg",
+  "featured": true,
+  "updatedAt": {
+    "$date": "2025-05-03T08:57:29.596Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68138a3eaae22fe9878b5380"
+  },
+  "title": "Snowy Mountains, Thailand",
+  "city": "Bangkok",
+  "address": "Somewhere in Thailand",
+  "distance": 500,
+  "price": 120,
+  "maxGroupSize": 8,
+  "desc": "this is the description",
+  "reviews": [],
+  "photo": "tour-img03.jpg",
+  "featured": true
+},
+{
+  "_id": {
+    "$oid": "68138a3eaae22fe9878b5381"
+  },
+  "title": "Beautiful Sunrise, Thailand",
+  "city": "Phuket",
+  "address": "Somewhere in Thailand",
+  "distance": 500,
+  "price": 130,
+  "maxGroupSize": 8,
+  "desc": "this is the description",
+  "reviews": [],
+  "photo": "tour-img04.jpg",
+  "featured": true
+},
+{
+  "_id": {
+    "$oid": "68138a3eaae22fe9878b5382"
+  },
+  "title": "Nusa Pendia Bali, Indonesia",
+  "city": "Bali",
+  "address": "Somewhere in Indonesia",
+  "distance": 500,
+  "price": 99,
+  "maxGroupSize": 8,
+  "desc": "this is the description",
+  "reviews": [],
+  "photo": "tour-img05.jpg",
+  "featured": true
+},
+{
+  "_id": {
+    "$oid": "68138a3eaae22fe9878b5383"
+  },
+  "title": "Cherry Blossoms Spring",
+  "city": "Tokyo",
+  "address": "Somewhere in Japan",
+  "distance": 500,
+  "price": 99,
+  "maxGroupSize": 8,
+  "desc": "this is the description",
+  "reviews": [],
+  "photo": "tour-img06.jpg",
+  "featured": true
+},
+{
+  "_id": {
+    "$oid": "68138a3eaae22fe9878b5384"
+  },
+  "title": "Holmen Lofoten, France",
+  "city": "Paris",
+  "address": "Somewhere in France",
+  "distance": 500,
+  "price": 99,
+  "maxGroupSize": 8,
+  "desc": "this is the description",
+  "reviews": [],
+  "photo": "tour-img07.jpg",
+  "featured": true
+},
+{
+  "_id": {
+    "$oid": "68138a3eaae22fe9878b5385"
+  },
+  "title": "Beautiful Snowy Mountains",
+  "city": "Bangkok",
+  "address": "Somewhere in Thailand",
+  "distance": 500,
+  "price": 99,
+  "maxGroupSize": 8,
+  "desc": "this is the description",
+  "reviews": [],
+  "photo": "tour-img03.jpg",
+  "featured": true
+},
+{
+  "_id": {
+    "$oid": "68138a3eaae22fe9878b5386"
+  },
+  "title": "Jaflong, Sylhet",
+  "city": "Sylhet",
+  "address": "Somewhere in Sylhet",
+  "distance": 100,
+  "price": 99,
+  "maxGroupSize": 5,
+  "desc": "this is the description",
+  "reviews": [],
+  "photo": "tour-img08.jpg",
+  "featured": false
+},
+{
+  "_id": {
+    "$oid": "68138a3eaae22fe9878b5387"
+  },
+  "title": "Cox's Bazar Sea Beach",
+  "city": "Chittagong",
+  "address": "Somewhere in Chittagong",
+  "distance": 500,
+  "price": 99,
+  "maxGroupSize": 8,
+  "desc": "this is the description",
+  "reviews": [],
+  "photo": "tour-img09.jpg",
+  "featured": false
+},
+{
+  "_id": {
+    "$oid": "683acb54fd89af821abb1f48"
+  },
+  "title": "Pame Lakeside",
+  "city": "Pokhara",
+  "address": "pkr@email.com",
+  "photo": "tour-1748683604588.jpg",
+  "desc": "Pokhara valley point.",
+  "price": 200,
+  "maxGroupSize": 5,
+  "reviews": [],
+  "featured": false,
+  "createdAt": {
+    "$date": "2025-05-31T09:26:44.603Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-31T09:26:44.603Z"
+  },
+  "__v": 0
+}]

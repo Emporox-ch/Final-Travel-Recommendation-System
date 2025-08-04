@@ -1,0 +1,28 @@
+[{
+  "_id": {
+    "$oid": "68173d963538f54566e0d8ce"
+  },
+  "userId": {
+    "$oid": "6814fd5b6e26c43e3017d3eb"
+  },
+  "__v": 0,
+  "city": "london paris bangkok ",
+  "featuredOnly": false,
+  "maxGroupSize": 9,
+  "maxPrice": 200,
+  "minPrice": 20
+},
+{
+  "_id": {
+    "$oid": "683aca7673b112abf33f3ffc"
+  },
+  "userId": {
+    "$oid": "683aca46fd89af821abb1f19"
+  },
+  "__v": 0,
+  "city": "Pokhara",
+  "featuredOnly": false,
+  "maxGroupSize": 3,
+  "maxPrice": 150,
+  "minPrice": 10
+}]

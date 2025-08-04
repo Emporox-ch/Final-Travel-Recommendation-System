@@ -1,0 +1,64 @@
+[{
+  "_id": {
+    "$oid": "6813b2cea51e7cb89a5902b7"
+  },
+  "username": "user",
+  "email": "user@gmail.com",
+  "password": "$2b$10$XVfFSGxD9w9SYlaOz7tM/.BBBoFJIGfYcX72UJ.csiMv8lAtqPV9.",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-05-01T17:43:42.514Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-01T17:43:42.514Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6813badb00bab62ec8ccddd4"
+  },
+  "username": "amrit",
+  "email": "amrit@gmail.com",
+  "password": "$2b$10$M6P9CnV7WlibTNWXfvpsuOzVZL3n4gPbYqM9hN56ptjCFaYgCzdSm",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-05-01T18:18:03.631Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-01T18:18:03.631Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6814fd5b6e26c43e3017d3eb"
+  },
+  "username": "ayush",
+  "email": "ayush@gmail.com",
+  "password": "$2b$10$ON2W27IuQbRxYIyOxAkPWOUGOcE4ix59C7prHzEMyWhd7/u2U6Vny",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-05-02T17:14:03.168Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-02T17:14:03.168Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683aca46fd89af821abb1f19"
+  },
+  "username": "Asus",
+  "email": "asus@email.com",
+  "password": "$2b$10$vubB7mF81EHVTzyaNOlVkOi5YcQUTSkMopcG8o3RCm/7riNF66Pqm",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-05-31T09:22:14.699Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-31T09:22:14.699Z"
+  },
+  "__v": 0
+}]
